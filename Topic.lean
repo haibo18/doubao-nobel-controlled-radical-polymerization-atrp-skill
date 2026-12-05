@@ -19,6 +19,7 @@ Open conjecture: reversible activation/deactivation between active radicals
 and dormant chains yields controlled molecular weight, narrow dispersity
 and preserved end groups across RDRP methods (ATRP, NMP, RAFT).
 The `sorry` marks an open goal; this is not a completed proof.
--/ntheorem candidate : candidateStatement := by sorry
+-/
+theorem candidate : candidateStatement := by sorry
 
 end NobelDaily
